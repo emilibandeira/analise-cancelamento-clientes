@@ -38,6 +38,28 @@ Retirando esses três grupos da base, a taxa de cancelamento dos clientes restan
 | Mais de 4 ligações ao call center | Criar um processo para resolver o problema do cliente em até 3 ligações |
 | Atraso de pagamento acima de 20 dias | Criar uma política para resolver atrasos em até 10 dias (equipe financeira) |
 
+## Visualização dos resultados
+
+Os gráficos abaixo mostram como diferentes características dos clientes estão relacionadas ao cancelamento na base analisada.
+
+### Cancelamento por duração do contrato
+
+![Taxa de cancelamento por duração do contrato](imagens/cancelamento_duracao_contrato.png)
+
+Clientes com contrato mensal apresentam a maior taxa de cancelamento, chegando a 100% nesta base.
+
+### Cancelamento por ligações ao call center
+
+![Taxa de cancelamento por ligações ao call center](imagens/cancelamento_ligacoes_callcenter.png)
+
+A taxa de cancelamento aumenta conforme cresce o número de ligações ao call center, atingindo valores muito altos a partir de cinco ligações.
+
+### Cancelamento por dias de atraso
+
+![Taxa de cancelamento por dias de atraso](imagens/cancelamento_dias_atraso.png)
+
+Clientes com mais de 20 dias de atraso apresentam taxa de cancelamento de 100% nesta base.
+
 ## Dados
 
 A base `cancelamentos.csv` é material do curso e **não está incluída neste repositório**. Para baixá-la, acesse a [pasta do enunciado no Google Drive](https://drive.google.com/drive/folders/1uDesZePdkhiraJmiyeZ-w5tfc8XsNYFZ?usp=drive_link) e salve o arquivo na mesma pasta do notebook.
