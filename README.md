@@ -85,10 +85,15 @@ O arquivo tem 50.000 linhas e 12 colunas:
 
 ```text
 .
+├── imagens/
+│   ├── cancelamento_dias_atraso.png
+│   ├── cancelamento_duracao_contrato.png
+│   └── cancelamento_ligacoes_callcenter.png
+├── .gitignore                    # arquivos ignorados pelo Git
 ├── analise_cancelamentos.ipynb   # notebook com a análise
 ├── cancelamentos.csv             # NÃO incluído: baixe pelo link da seção Dados
-├── requirements.txt              # dependências do projeto
-└── README.md
+├── README.md
+└── requirements.txt              # dependências do projeto
 ```
 
 ## Como executar
